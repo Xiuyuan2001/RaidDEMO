@@ -1,0 +1,34 @@
+﻿
+
+<linker>
+
+	<assembly fullname="Game.Core">
+	    <type fullname="Game.Core.AppPaths" preserve="all"/>
+		<type fullname="Game.Core.SaveIO" preserve="all"/>
+		<type fullname="Game.Core.ResourceService" preserve="all"/>
+		<type fullname="Game.Core.PoolManager" preserve="all"/>
+		<type fullname="Game.Core.InputService" preserve="all"/>
+		<type fullname="Game.Core.CameraService" preserve="all"/>
+		<type fullname="Game.Core.AudioService" preserve="all"/>
+		<type fullname="Game.Core.VfxService" preserve="all"/>
+		<type fullname="Game.Core.UIViewBinder" preserve="all"/>
+		<type fullname="Game.Core.UIRootCanvas" preserve="all"/>
+		<type fullname="Game.Core.EntityView" preserve="all"/>
+		<type fullname="Game.Core.EntityViewRegistry" preserve="all"/>
+		<type fullname="Game.Core.EngineFacade" preserve="all"/>
+		
+	</assembly>
+
+	<assembly fullname="UnityEngine.CoreModule">
+	    <type fullname="UnityEngine.GameObject" preserve="all"/>
+		<type fullname="UnityEngine.Transform" preserve="all"/>
+		<type fullname="UnityEngine.RectTransform" preserve="all"/>
+		<type fullname="UnityEngine.Vector2" preserve="all"/>
+		<type fullname="UnityEngine.Vector3" preserve="all"/>
+		<type fullname="UnityEngine.Quaternion" preserve="all"/>
+		<type fullname="UnityEngine.Time" preserve="all"/>
+		<type fullname="UnityEngine.Application" preserve="all"/>
+		
+	</assembly>
+
+</linker>

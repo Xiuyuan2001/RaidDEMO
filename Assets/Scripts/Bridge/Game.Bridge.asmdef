@@ -1,0 +1,17 @@
+{
+    "name": "Game.Bridge",
+    "rootNamespace": "Game.Bridge",
+    "references": [
+        "Game.Core",
+        "XLua.Runtime"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
